@@ -1,5 +1,5 @@
 window.DADOS_EQUIPAS = {
- "gerado": "2026-11-02T04:45:58.308Z",
+ "gerado": "2026-11-09T12:21:17.561Z",
  "fonte": "en.wikipedia.org (CC BY-SA 4.0)",
  "divisoes": [
   {
@@ -3246,7 +3246,7 @@ window.DADOS_EQUIPAS = {
    "cor2": "#000000",
    "estadio": "Estádio José Alvalade",
    "capacidade": 52095,
-   "treinador": "Tiago Fernandes (interim)",
+   "treinador": "Paulo Fonseca",
    "posicaoAnterior": 2,
    "promovido": false,
    "despromovido": false,
