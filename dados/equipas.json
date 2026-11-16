@@ -1,5 +1,5 @@
 {
- "gerado": "2026-11-09T12:21:17.561Z",
+ "gerado": "2026-11-16T12:17:24.467Z",
  "fonte": "en.wikipedia.org (CC BY-SA 4.0)",
  "divisoes": [
   {
@@ -272,7 +272,7 @@
      "num": 55
     },
     {
-     "nome": "Gu Costa",
+     "nome": "Gustavo Costa",
      "nac": "POR",
      "pos": 1,
      "num": 57
@@ -2057,7 +2057,7 @@
    "cor1": "#FF0000",
    "cor2": "#FFFFFF",
    "estadio": "Estádio do Marítimo",
-   "capacidade": 10600,
+   "capacidade": 10932,
    "treinador": "Mitchell van der Gaag",
    "posicaoAnterior": null,
    "promovido": true,
@@ -4464,12 +4464,6 @@
    "despromovido": false,
    "jogadores": [
     {
-     "nome": "Rafael Santos",
-     "nac": "BRA",
-     "pos": 0,
-     "num": 1
-    },
-    {
      "nome": "Eduardo Doma",
      "nac": "BRA",
      "pos": 1,
@@ -4516,12 +4510,6 @@
      "nac": "BRA",
      "pos": 2,
      "num": 10
-    },
-    {
-     "nome": "Yannick Bolasie",
-     "nac": "COD",
-     "pos": 3,
-     "num": 11
     },
     {
      "nome": "Fernando",
@@ -4576,12 +4564,6 @@
      "nac": "BRA",
      "pos": 2,
      "num": 22
-    },
-    {
-     "nome": "Dudu",
-     "nac": "BRA",
-     "pos": 1,
-     "num": 23
     },
     {
      "nome": "Victor Caetano",
@@ -6803,12 +6785,6 @@
      "num": 15
     },
     {
-     "nome": "Cristian Tassano",
-     "nac": "URU",
-     "pos": 1,
-     "num": 17
-    },
-    {
      "nome": "Duplexe Tchamba",
      "nac": "CMR",
      "pos": 1,
@@ -6831,12 +6807,6 @@
      "nac": "BRA",
      "pos": 3,
      "num": 22
-    },
-    {
-     "nome": "Franco Catarozzi",
-     "nac": "URU",
-     "pos": 2,
-     "num": 23
     },
     {
      "nome": "David Braga",
@@ -6920,6 +6890,60 @@
      "nome": "João Lucas",
      "nac": "BRA",
      "pos": 1,
+     "num": null
+    },
+    {
+     "nome": "Andrés González",
+     "nac": "COL",
+     "pos": 3,
+     "num": 20
+    },
+    {
+     "nome": "Rafael",
+     "nac": "BRA",
+     "pos": 2,
+     "num": 62
+    },
+    {
+     "nome": "Paulo Henrique",
+     "nac": "BRA",
+     "pos": 3,
+     "num": 64
+    },
+    {
+     "nome": "Miguel",
+     "nac": "BRA",
+     "pos": 2,
+     "num": 65
+    },
+    {
+     "nome": "Iván Alvariño",
+     "nac": "ARG",
+     "pos": 1,
+     "num": null
+    },
+    {
+     "nome": "Kadu",
+     "nac": "BRA",
+     "pos": 1,
+     "num": null
+    },
+    {
+     "nome": "Dodô",
+     "nac": "BRA",
+     "pos": 2,
+     "num": null
+    },
+    {
+     "nome": "Guty",
+     "nac": "BRA",
+     "pos": 2,
+     "num": null
+    },
+    {
+     "nome": "Marrony",
+     "nac": "BRA",
+     "pos": 3,
      "num": null
     }
    ]
@@ -7566,6 +7590,12 @@
      "nac": "BRA",
      "pos": 1,
      "num": 43
+    },
+    {
+     "nome": "Loide Augusto",
+     "nac": "ANG",
+     "pos": 3,
+     "num": 45
     },
     {
      "nome": "Carlos Cuesta",
@@ -13477,7 +13507,7 @@
    "cor2": "#0E00EE",
    "estadio": "Castelão",
    "capacidade": 63903,
-   "treinador": "Paulo Autuori",
+   "treinador": "Juan Pablo Vojvoda",
    "posicaoAnterior": null,
    "promovido": false,
    "despromovido": true,
