@@ -1,5 +1,5 @@
 window.DADOS_EQUIPAS = {
- "gerado": "2026-11-16T12:17:24.467Z",
+ "gerado": "2026-11-23T13:52:36.237Z",
  "fonte": "en.wikipedia.org (CC BY-SA 4.0)",
  "divisoes": [
   {
@@ -3016,12 +3016,6 @@ window.DADOS_EQUIPAS = {
      "num": 54
     },
     {
-     "nome": "Samuel Alves",
-     "nac": "BRA",
-     "pos": 3,
-     "num": 67
-    },
-    {
      "nome": "Caike",
      "nac": "BRA",
      "pos": 1,
@@ -4458,7 +4452,7 @@ window.DADOS_EQUIPAS = {
    "cor2": "#007744",
    "estadio": "Arena Condá",
    "capacidade": 20089,
-   "treinador": "Rafael Lacerda",
+   "treinador": "Vinícius Bergantin",
    "posicaoAnterior": null,
    "promovido": true,
    "despromovido": false,
@@ -4898,7 +4892,7 @@ window.DADOS_EQUIPAS = {
    "cor2": "#000000",
    "estadio": "Couto Pereira",
    "capacidade": 40502,
-   "treinador": "Fernando Seabra",
+   "treinador": "Vacant",
    "posicaoAnterior": null,
    "promovido": true,
    "despromovido": false,
@@ -6719,7 +6713,7 @@ window.DADOS_EQUIPAS = {
      "num": 1
     },
     {
-     "nome": "Matheus Alexandre",
+     "nome": "João Lucas",
      "nac": "BRA",
      "pos": 1,
      "num": 2
@@ -6887,7 +6881,7 @@ window.DADOS_EQUIPAS = {
      "num": 97
     },
     {
-     "nome": "João Lucas",
+     "nome": "Matheus Alexandre",
      "nac": "BRA",
      "pos": 1,
      "num": null
@@ -7616,12 +7610,6 @@ window.DADOS_EQUIPAS = {
      "num": 60
     },
     {
-     "nome": "Walace Falcão",
-     "nac": "BRA",
-     "pos": 1,
-     "num": 64
-    },
-    {
      "nome": "Cuiabano",
      "nac": "BRA",
      "pos": 1,
@@ -7671,7 +7659,7 @@ window.DADOS_EQUIPAS = {
    "cor2": "#FFFFFF",
    "estadio": "Barradão",
    "capacidade": 35618,
-   "treinador": "Jair Ventura",
+   "treinador": "Rafael Lacerda",
    "posicaoAnterior": 15,
    "promovido": false,
    "despromovido": false,
@@ -9828,7 +9816,7 @@ window.DADOS_EQUIPAS = {
    "nivel": 5,
    "cor1": "#FF0000",
    "cor2": "#000000",
-   "estadio": "Estádio Municipal 25 de Abril, Penafiel",
+   "estadio": "Estádio Municipal 25 de Abril",
    "capacidade": 5230,
    "treinador": "José Manuel Aira",
    "posicaoAnterior": 14,
@@ -11506,8 +11494,8 @@ window.DADOS_EQUIPAS = {
      "num": 2
     },
     {
-     "nome": "Nathan Pelae",
-     "nac": "BRA",
+     "nome": "Luca Sosa",
+     "nac": "ARG",
      "pos": 1,
      "num": 3
     },
@@ -11522,6 +11510,12 @@ window.DADOS_EQUIPAS = {
      "nac": "ARG",
      "pos": 2,
      "num": 5
+    },
+    {
+     "nome": "Gabriel Domingos",
+     "nac": "BRA",
+     "pos": 2,
+     "num": 6
     },
     {
      "nome": "Guilherme Parede",
@@ -11542,22 +11536,10 @@ window.DADOS_EQUIPAS = {
      "num": 9
     },
     {
-     "nome": "Yago Souza",
-     "nac": "BRA",
-     "pos": 2,
-     "num": 10
-    },
-    {
-     "nome": "Gabriel Barros",
-     "nac": "BRA",
-     "pos": 3,
-     "num": 11
-    },
-    {
-     "nome": "Samuel Alves",
+     "nome": "Heitor",
      "nac": "BRA",
      "pos": 1,
-     "num": 12
+     "num": 13
     },
     {
      "nome": "Alex Silva",
@@ -11596,10 +11578,16 @@ window.DADOS_EQUIPAS = {
      "num": 21
     },
     {
-     "nome": "Léo Alaba",
+     "nome": "Tobias Ostchega",
+     "nac": "ARG",
+     "pos": 1,
+     "num": 25
+    },
+    {
+     "nome": "Manoel",
      "nac": "BRA",
      "pos": 1,
-     "num": 22
+     "num": 26
     },
     {
      "nome": "Cássio",
@@ -11608,28 +11596,10 @@ window.DADOS_EQUIPAS = {
      "num": 27
     },
     {
-     "nome": "Dalbert",
+     "nome": "Fábio",
      "nac": "BRA",
      "pos": 1,
-     "num": 29
-    },
-    {
-     "nome": "Yago Santos",
-     "nac": "BRA",
-     "pos": 2,
-     "num": 33
-    },
-    {
-     "nome": "Jhonny",
-     "nac": "BRA",
-     "pos": 1,
-     "num": 42
-    },
-    {
-     "nome": "Wesley",
-     "nac": "BRA",
-     "pos": 1,
-     "num": 43
+     "num": 31
     },
     {
      "nome": "Thallyson",
@@ -11656,28 +11626,28 @@ window.DADOS_EQUIPAS = {
      "num": 55
     },
     {
-     "nome": "Yarlen",
-     "nac": "BRA",
-     "pos": 3,
-     "num": 67
-    },
-    {
      "nome": "Matías Segovia",
      "nac": "PAR",
      "pos": 3,
      "num": 77
     },
     {
-     "nome": "Jhonatan Lima",
+     "nome": "Gustavo Barreto",
      "nac": "BRA",
      "pos": 2,
      "num": 88
     },
     {
-     "nome": "Artur",
+     "nome": "Bruno Brígido",
      "nac": "BRA",
-     "pos": 1,
-     "num": 96
+     "pos": 0,
+     "num": 91
+    },
+    {
+     "nome": "Jorge Jiménez",
+     "nac": "PAR",
+     "pos": 2,
+     "num": 93
     },
     {
      "nome": "Val Soares",
@@ -11686,28 +11656,10 @@ window.DADOS_EQUIPAS = {
      "num": 97
     },
     {
-     "nome": "Heitor",
-     "nac": "BRA",
-     "pos": 1,
-     "num": null
-    },
-    {
-     "nome": "Kaique Zizero",
+     "nome": "Marcelo Maçola",
      "nac": "BRA",
      "pos": 3,
-     "num": null
-    },
-    {
-     "nome": "Thauan Willians",
-     "nac": "BRA",
-     "pos": 3,
-     "num": null
-    },
-    {
-     "nome": "Rodrigo Piñeiro",
-     "nac": "URU",
-     "pos": 3,
-     "num": null
+     "num": 99
     }
    ]
   },
@@ -11741,13 +11693,13 @@ window.DADOS_EQUIPAS = {
      "num": null
     },
     {
-     "nome": "Jhonatan Luiz",
+     "nome": "Luan Polli",
      "nac": "BRA",
      "pos": 0,
      "num": null
     },
     {
-     "nome": "Luan Polli",
+     "nome": "Tony Batista",
      "nac": "BRA",
      "pos": 0,
      "num": null
@@ -11759,8 +11711,8 @@ window.DADOS_EQUIPAS = {
      "num": null
     },
     {
-     "nome": "Kazim",
-     "nac": "BRA",
+     "nome": "Jhan Pool Torres",
+     "nac": "COL",
      "pos": 1,
      "num": null
     },
@@ -11813,12 +11765,6 @@ window.DADOS_EQUIPAS = {
      "num": null
     },
     {
-     "nome": "Rodrigo Gelado",
-     "nac": "BRA",
-     "pos": 1,
-     "num": null
-    },
-    {
      "nome": "Zeca",
      "nac": "BRA",
      "pos": 1,
@@ -11831,7 +11777,25 @@ window.DADOS_EQUIPAS = {
      "num": null
     },
     {
+     "nome": "Felipe Negrucci",
+     "nac": "BRA",
+     "pos": 2,
+     "num": null
+    },
+    {
      "nome": "Fabrício Isidoro",
+     "nac": "BRA",
+     "pos": 2,
+     "num": null
+    },
+    {
+     "nome": "Yago Santos",
+     "nac": "BRA",
+     "pos": 2,
+     "num": null
+    },
+    {
+     "nome": "Assis",
      "nac": "BRA",
      "pos": 2,
      "num": null
@@ -11844,12 +11808,6 @@ window.DADOS_EQUIPAS = {
     },
     {
      "nome": "Gustavinho",
-     "nac": "BRA",
-     "pos": 2,
-     "num": null
-    },
-    {
-     "nome": "Ian Luccas",
      "nac": "BRA",
      "pos": 2,
      "num": null
@@ -11891,7 +11849,7 @@ window.DADOS_EQUIPAS = {
      "num": null
     },
     {
-     "nome": "Cauã",
+     "nome": "Yarlen",
      "nac": "BRA",
      "pos": 3,
      "num": null
@@ -11903,20 +11861,20 @@ window.DADOS_EQUIPAS = {
      "num": null
     },
     {
-     "nome": "Gabriel Moysés",
+     "nome": "Carlinhos",
      "nac": "BRA",
      "pos": 3,
      "num": null
     },
     {
-     "nome": "Leandro Alves",
+     "nome": "Max",
      "nac": "BRA",
      "pos": 3,
      "num": null
     },
     {
-     "nome": "Léo Chú",
-     "nac": "BRA",
+     "nome": "Wilinton Aponzá",
+     "nac": "COL",
      "pos": 3,
      "num": null
     },
@@ -11927,7 +11885,7 @@ window.DADOS_EQUIPAS = {
      "num": null
     },
     {
-     "nome": "Ruan Assis",
+     "nome": "Gustavão",
      "nac": "BRA",
      "pos": 3,
      "num": null
@@ -12199,7 +12157,7 @@ window.DADOS_EQUIPAS = {
    "cor2": "#0000FF",
    "estadio": "Estádio da Ressacada",
    "capacidade": 17800,
-   "treinador": "Allan Aal",
+   "treinador": "Marquinhos (caretaker)",
    "posicaoAnterior": 9,
    "promovido": false,
    "despromovido": false,
@@ -12233,12 +12191,6 @@ window.DADOS_EQUIPAS = {
      "nac": "BRA",
      "pos": 2,
      "num": 5
-    },
-    {
-     "nome": "Nicolás Cabral",
-     "nac": "ARG",
-     "pos": 1,
-     "num": 6
     },
     {
      "nome": "Léo Chú",
@@ -12283,10 +12235,10 @@ window.DADOS_EQUIPAS = {
      "num": 15
     },
     {
-     "nome": "Jamerson",
+     "nome": "Juan Rocha",
      "nac": "BRA",
-     "pos": 2,
-     "num": 16
+     "pos": 3,
+     "num": 17
     },
     {
      "nome": "Hyan",
@@ -12295,9 +12247,9 @@ window.DADOS_EQUIPAS = {
      "num": 18
     },
     {
-     "nome": "Vinicius Gugel",
+     "nome": "Caio Suassuna",
      "nac": "BRA",
-     "pos": 2,
+     "pos": 3,
      "num": 19
     },
     {
@@ -12313,6 +12265,18 @@ window.DADOS_EQUIPAS = {
      "num": 21
     },
     {
+     "nome": "João Vitor",
+     "nac": "BRA",
+     "pos": 1,
+     "num": 22
+    },
+    {
+     "nome": "Gabriel Cipriano",
+     "nac": "BRA",
+     "pos": 3,
+     "num": 23
+    },
+    {
      "nome": "Paulo Vitor",
      "nac": "BRA",
      "pos": 2,
@@ -12325,10 +12289,10 @@ window.DADOS_EQUIPAS = {
      "num": 27
     },
     {
-     "nome": "Léo",
+     "nome": "Pedrão",
      "nac": "BRA",
-     "pos": 0,
-     "num": 33
+     "pos": 1,
+     "num": 35
     },
     {
      "nome": "Douglas Teixeira",
@@ -12337,28 +12301,34 @@ window.DADOS_EQUIPAS = {
      "num": 36
     },
     {
+     "nome": "Rildo",
+     "nac": "BRA",
+     "pos": 2,
+     "num": 37
+    },
+    {
      "nome": "Jefferson Maciel",
      "nac": "BRA",
      "pos": 1,
      "num": 38
     },
     {
-     "nome": "Léo Aragão",
-     "nac": "BRA",
-     "pos": 0,
-     "num": 41
-    },
-    {
-     "nome": "Thayllon",
-     "nac": "BRA",
-     "pos": 3,
-     "num": 43
-    },
-    {
-     "nome": "João Maistro",
+     "nome": "Reynaldo",
      "nac": "BRA",
      "pos": 1,
-     "num": 50
+     "num": 40
+    },
+    {
+     "nome": "William",
+     "nac": "BRA",
+     "pos": 1,
+     "num": 56
+    },
+    {
+     "nome": "Filipinho",
+     "nac": "BRA",
+     "pos": 3,
+     "num": 59
     },
     {
      "nome": "Mateus Quaresma",
@@ -12367,10 +12337,10 @@ window.DADOS_EQUIPAS = {
      "num": 66
     },
     {
-     "nome": "Joaquim",
+     "nome": "Gaspar",
      "nac": "BRA",
-     "pos": 0,
-     "num": 71
+     "pos": 3,
+     "num": 70
     },
     {
      "nome": "Zé Ricardo",
@@ -12383,12 +12353,6 @@ window.DADOS_EQUIPAS = {
      "nac": "BRA",
      "pos": 3,
      "num": 90
-    },
-    {
-     "nome": "Vinicius Marques",
-     "nac": "BRA",
-     "pos": 1,
-     "num": 91
     },
     {
      "nome": "Bruno Ferreira",
@@ -12422,232 +12386,160 @@ window.DADOS_EQUIPAS = {
    "despromovido": false,
    "jogadores": [
     {
-     "nome": "Adriano",
-     "nac": "BRA",
-     "pos": 0,
-     "num": null
-    },
-    {
-     "nome": "Brenno",
-     "nac": "BRA",
-     "pos": 0,
-     "num": null
-    },
-    {
-     "nome": "Jordan",
-     "nac": "BRA",
-     "pos": 0,
-     "num": null
-    },
-    {
      "nome": "Victor Souza",
      "nac": "BRA",
      "pos": 0,
-     "num": null
-    },
-    {
-     "nome": "Badaró",
-     "nac": "BRA",
-     "pos": 1,
-     "num": null
-    },
-    {
-     "nome": "Carlos Eduardo",
-     "nac": "BRA",
-     "pos": 1,
-     "num": null
-    },
-    {
-     "nome": "Darlan",
-     "nac": "BRA",
-     "pos": 1,
-     "num": null
-    },
-    {
-     "nome": "Ericson",
-     "nac": "BRA",
-     "pos": 1,
-     "num": null
-    },
-    {
-     "nome": "Gui Mariano",
-     "nac": "BRA",
-     "pos": 1,
-     "num": null
-    },
-    {
-     "nome": "Gustavo Vilar",
-     "nac": "BRA",
-     "pos": 1,
-     "num": null
-    },
-    {
-     "nome": "Wallace",
-     "nac": "BRA",
-     "pos": 1,
-     "num": null
-    },
-    {
-     "nome": "Felipe Vieira",
-     "nac": "BRA",
-     "pos": 1,
-     "num": null
-    },
-    {
-     "nome": "Gabriel Inocêncio",
-     "nac": "BRA",
-     "pos": 1,
-     "num": null
-    },
-    {
-     "nome": "Henrique Teles",
-     "nac": "BRA",
-     "pos": 1,
-     "num": null
+     "num": 1
     },
     {
      "nome": "Jonathan",
      "nac": "BRA",
      "pos": 1,
-     "num": null
+     "num": 2
     },
     {
-     "nome": "Patrick Brey",
+     "nome": "Ericson",
      "nac": "BRA",
      "pos": 1,
-     "num": null
+     "num": 3
     },
     {
-     "nome": "Pedrinho",
+     "nome": "Gustavo Vilar",
      "nac": "BRA",
      "pos": 1,
-     "num": null
-    },
-    {
-     "nome": "Erik",
-     "nac": "BRA",
-     "pos": 2,
-     "num": null
-    },
-    {
-     "nome": "Everton Morelli",
-     "nac": "BRA",
-     "pos": 2,
-     "num": null
-    },
-    {
-     "nome": "Leandro Maciel",
-     "nac": "ARG",
-     "pos": 2,
-     "num": null
-    },
-    {
-     "nome": "Marco Antônio",
-     "nac": "BRA",
-     "pos": 2,
-     "num": null
-    },
-    {
-     "nome": "Marquinho",
-     "nac": "BRA",
-     "pos": 2,
-     "num": null
-    },
-    {
-     "nome": "Matheus Sales",
-     "nac": "BRA",
-     "pos": 2,
-     "num": null
-    },
-    {
-     "nome": "Pedro Tortello",
-     "nac": "BRA",
-     "pos": 2,
-     "num": null
-    },
-    {
-     "nome": "Penha",
-     "nac": "BRA",
-     "pos": 2,
-     "num": null
-    },
-    {
-     "nome": "Rafael Gava",
-     "nac": "BRA",
-     "pos": 2,
-     "num": null
-    },
-    {
-     "nome": "Thiago Moraes",
-     "nac": "BRA",
-     "pos": 2,
-     "num": null
-    },
-    {
-     "nome": "Yuri Felipe",
-     "nac": "BRA",
-     "pos": 2,
-     "num": null
-    },
-    {
-     "nome": "Guilherme Queiróz",
-     "nac": "BRA",
-     "pos": 3,
-     "num": null
-    },
-    {
-     "nome": "Hygor",
-     "nac": "BRA",
-     "pos": 3,
-     "num": null
-    },
-    {
-     "nome": "Jefferson Nem",
-     "nac": "BRA",
-     "pos": 3,
-     "num": null
+     "num": 4
     },
     {
      "nome": "Kelvin",
      "nac": "BRA",
      "pos": 3,
-     "num": null
+     "num": 7
     },
     {
-     "nome": "Luizão",
+     "nome": "Everton Morelli",
      "nac": "BRA",
-     "pos": 3,
-     "num": null
+     "pos": 2,
+     "num": 8
     },
     {
-     "nome": "Márcio Maranhão",
+     "nome": "Hygor",
      "nac": "BRA",
      "pos": 3,
-     "num": null
+     "num": 9
     },
     {
-     "nome": "Ruan Pablo",
+     "nome": "Rafael Gava",
      "nac": "BRA",
-     "pos": 3,
-     "num": null
+     "pos": 2,
+     "num": 10
     },
     {
-     "nome": "Thalles",
+     "nome": "Jordan",
+     "nac": "BRA",
+     "pos": 0,
+     "num": 12
+    },
+    {
+     "nome": "Wallace",
+     "nac": "BRA",
+     "pos": 1,
+     "num": 13
+    },
+    {
+     "nome": "Carlos Eduardo",
+     "nac": "BRA",
+     "pos": 1,
+     "num": 14
+    },
+    {
+     "nome": "Gui Mariano",
+     "nac": "BRA",
+     "pos": 1,
+     "num": 15
+    },
+    {
+     "nome": "Matheus Sales",
+     "nac": "BRA",
+     "pos": 2,
+     "num": 16
+    },
+    {
+     "nome": "Guilherme Queiróz",
      "nac": "BRA",
      "pos": 3,
-     "num": null
+     "num": 17
+    },
+    {
+     "nome": "Arthur Caíke",
+     "nac": "BRA",
+     "pos": 3,
+     "num": 18
+    },
+    {
+     "nome": "Yuri Felipe",
+     "nac": "BRA",
+     "pos": 2,
+     "num": 20
+    },
+    {
+     "nome": "Jadson",
+     "nac": "BRA",
+     "pos": 3,
+     "num": 21
+    },
+    {
+     "nome": "Gabriel Inocêncio",
+     "nac": "BRA",
+     "pos": 1,
+     "num": 22
     },
     {
      "nome": "Wesley Santos",
      "nac": "BRA",
      "pos": 3,
-     "num": null
+     "num": 23
+    },
+    {
+     "nome": "Darlan",
+     "nac": "BRA",
+     "pos": 1,
+     "num": 27
+    },
+    {
+     "nome": "Marco Antônio",
+     "nac": "BRA",
+     "pos": 2,
+     "num": 28
+    },
+    {
+     "nome": "Thiaguinho",
+     "nac": "BRA",
+     "pos": 2,
+     "num": 29
     },
     {
      "nome": "Zé Hugo",
      "nac": "BRA",
      "pos": 3,
-     "num": null
+     "num": 30
+    },
+    {
+     "nome": "Pedrinho",
+     "nac": "BRA",
+     "pos": 1,
+     "num": 31
+    },
+    {
+     "nome": "Erik Rebello",
+     "nac": "BRA",
+     "pos": 2,
+     "num": 33
+    },
+    {
+     "nome": "Badaró",
+     "nac": "BRA",
+     "pos": 1,
+     "num": 34
     }
    ]
   },
@@ -13135,7 +13027,7 @@ window.DADOS_EQUIPAS = {
     {
      "nome": "Jhonata Robert",
      "nac": "BRA",
-     "pos": 2,
+     "pos": 3,
      "num": 10
     },
     {
@@ -13155,6 +13047,12 @@ window.DADOS_EQUIPAS = {
      "nac": "BRA",
      "pos": 2,
      "num": 14
+    },
+    {
+     "nome": "Thales",
+     "nac": "BRA",
+     "pos": 3,
+     "num": 19
     },
     {
      "nome": "João Carlos",
@@ -13205,12 +13103,6 @@ window.DADOS_EQUIPAS = {
      "num": 37
     },
     {
-     "nome": "Thales",
-     "nac": "BRA",
-     "pos": 3,
-     "num": 39
-    },
-    {
      "nome": "Jean Irmer",
      "nac": "BRA",
      "pos": 2,
@@ -13221,6 +13113,12 @@ window.DADOS_EQUIPAS = {
      "nac": "BRA",
      "pos": 1,
      "num": 43
+    },
+    {
+     "nome": "Rômulo Júnior",
+     "nac": "BRA",
+     "pos": 1,
+     "num": 47
     },
     {
      "nome": "Thiaguinho",
@@ -13255,7 +13153,7 @@ window.DADOS_EQUIPAS = {
     {
      "nome": "Rómulo Otero",
      "nac": "VEN",
-     "pos": 3,
+     "pos": 2,
      "num": 91
     },
     {
@@ -13263,12 +13161,6 @@ window.DADOS_EQUIPAS = {
      "nac": "BRA",
      "pos": 1,
      "num": 97
-    },
-    {
-     "nome": "Rômulo Júnior",
-     "nac": "BRA",
-     "pos": 1,
-     "num": null
     }
    ]
   },
@@ -13314,12 +13206,6 @@ window.DADOS_EQUIPAS = {
      "num": 5
     },
     {
-     "nome": "Marlon",
-     "nac": "BRA",
-     "pos": 1,
-     "num": 6
-    },
-    {
      "nome": "Ramon",
      "nac": "BRA",
      "pos": 3,
@@ -13360,6 +13246,12 @@ window.DADOS_EQUIPAS = {
      "nac": "BRA",
      "pos": 2,
      "num": 20
+    },
+    {
+     "nome": "Marcos Júnior",
+     "nac": "BRA",
+     "pos": 2,
+     "num": 23
     },
     {
      "nome": "Rodrigo Rodrigues",
@@ -13416,12 +13308,6 @@ window.DADOS_EQUIPAS = {
      "num": 41
     },
     {
-     "nome": "João Araújo",
-     "nac": "BRA",
-     "pos": 2,
-     "num": 49
-    },
-    {
      "nome": "Weverson",
      "nac": "BRA",
      "pos": 2,
@@ -13446,12 +13332,6 @@ window.DADOS_EQUIPAS = {
      "num": 77
     },
     {
-     "nome": "Pedro Mello",
-     "nac": "BRA",
-     "pos": 0,
-     "num": 78
-    },
-    {
      "nome": "Fábio Gomes",
      "nac": "BRA",
      "pos": 3,
@@ -13474,24 +13354,6 @@ window.DADOS_EQUIPAS = {
      "nac": "BRA",
      "pos": 2,
      "num": 97
-    },
-    {
-     "nome": "Nathan Cruz",
-     "nac": "BRA",
-     "pos": 3,
-     "num": 99
-    },
-    {
-     "nome": "Vitão",
-     "nac": "BRA",
-     "pos": 1,
-     "num": null
-    },
-    {
-     "nome": "Luiz Felipe",
-     "nac": "BRA",
-     "pos": 2,
-     "num": null
     }
    ]
   },
@@ -14188,13 +14050,19 @@ window.DADOS_EQUIPAS = {
      "num": 2
     },
     {
+     "nome": "Victor Feitosa",
+     "nac": "BRA",
+     "pos": 2,
+     "num": 3
+    },
+    {
      "nome": "Wallace",
      "nac": "BRA",
      "pos": 1,
      "num": 4
     },
     {
-     "nome": "André Luiz",
+     "nome": "Tárik",
      "nac": "BRA",
      "pos": 2,
      "num": 5
@@ -14218,13 +14086,13 @@ window.DADOS_EQUIPAS = {
      "num": 8
     },
     {
-     "nome": "Bruno Santos",
+     "nome": "Gilberto",
      "nac": "BRA",
      "pos": 3,
      "num": 9
     },
     {
-     "nome": "Iago Teles",
+     "nome": "Pablo Dyego",
      "nac": "BRA",
      "pos": 3,
      "num": 11
@@ -14242,12 +14110,6 @@ window.DADOS_EQUIPAS = {
      "num": 13
     },
     {
-     "nome": "Yuri Lima",
-     "nac": "BRA",
-     "pos": 1,
-     "num": 14
-    },
-    {
      "nome": "Gabriel Lacerda",
      "nac": "BRA",
      "pos": 1,
@@ -14260,9 +14122,9 @@ window.DADOS_EQUIPAS = {
      "num": 17
     },
     {
-     "nome": "Paulinho Moccelin",
+     "nome": "Juninho",
      "nac": "BRA",
-     "pos": 3,
+     "pos": 2,
      "num": 18
     },
     {
@@ -14270,6 +14132,18 @@ window.DADOS_EQUIPAS = {
      "nac": "BRA",
      "pos": 2,
      "num": 20
+    },
+    {
+     "nome": "Fellipinho",
+     "nac": "BRA",
+     "pos": 3,
+     "num": 21
+    },
+    {
+     "nome": "Artur",
+     "nac": "BRA",
+     "pos": 1,
+     "num": 22
     },
     {
      "nome": "William Pottker",
@@ -14288,6 +14162,18 @@ window.DADOS_EQUIPAS = {
      "nac": "BRA",
      "pos": 3,
      "num": 28
+    },
+    {
+     "nome": "Raí Nascimento",
+     "nac": "BRA",
+     "pos": 3,
+     "num": 28
+    },
+    {
+     "nome": "Herbert",
+     "nac": "BRA",
+     "pos": 3,
+     "num": 29
     },
     {
      "nome": "Maurício Kozlinski",
@@ -14314,19 +14200,19 @@ window.DADOS_EQUIPAS = {
      "num": 34
     },
     {
+     "nome": "Geovane Meurer",
+     "nac": "BRA",
+     "pos": 2,
+     "num": 38
+    },
+    {
      "nome": "Caio",
      "nac": "BRA",
      "pos": 1,
-     "num": 39
+     "num": 44
     },
     {
      "nome": "Chumbinho",
-     "nac": "BRA",
-     "pos": 2,
-     "num": 53
-    },
-    {
-     "nome": "Caio Rafael",
      "nac": "BRA",
      "pos": 2,
      "num": 55
@@ -14336,12 +14222,6 @@ window.DADOS_EQUIPAS = {
      "nac": "BRA",
      "pos": 2,
      "num": 57
-    },
-    {
-     "nome": "Gilberto",
-     "nac": "BRA",
-     "pos": 3,
-     "num": 70
     },
     {
      "nome": "Guilherme Portuga",
@@ -14362,19 +14242,25 @@ window.DADOS_EQUIPAS = {
      "num": 99
     },
     {
-     "nome": "Thiago Parente",
+     "nome": "Weverton",
      "nac": "BRA",
-     "pos": 0,
+     "pos": 1,
      "num": null
     },
     {
-     "nome": "William Hartmann",
+     "nome": "Fabiano",
      "nac": "BRA",
-     "pos": 0,
+     "pos": 2,
      "num": null
     },
     {
-     "nome": "Fernando Asafe",
+     "nome": "João Andrade",
+     "nac": "BRA",
+     "pos": 3,
+     "num": null
+    },
+    {
+     "nome": "Herbert",
      "nac": "BRA",
      "pos": 3,
      "num": null
@@ -14477,6 +14363,12 @@ window.DADOS_EQUIPAS = {
      "num": 15
     },
     {
+     "nome": "Luiz Claudio",
+     "nac": "BRA",
+     "pos": 3,
+     "num": 16
+    },
+    {
      "nome": "Kauã Maranhão",
      "nac": "BRA",
      "pos": 3,
@@ -14561,10 +14453,10 @@ window.DADOS_EQUIPAS = {
      "num": 72
     },
     {
-     "nome": "Juninho",
+     "nome": "Danielzinho",
      "nac": "BRA",
-     "pos": 2,
-     "num": 77
+     "pos": 3,
+     "num": 78
     },
     {
      "nome": "Reginaldo",
@@ -14576,12 +14468,6 @@ window.DADOS_EQUIPAS = {
      "nome": "Léo Honorio",
      "nac": "BRA",
      "pos": 0,
-     "num": null
-    },
-    {
-     "nome": "Danielzinho",
-     "nac": "BRA",
-     "pos": 3,
      "num": null
     }
    ]
@@ -14851,6 +14737,12 @@ window.DADOS_EQUIPAS = {
      "num": 2
     },
     {
+     "nome": "William Klaus",
+     "nac": "BRA",
+     "pos": 1,
+     "num": 4
+    },
+    {
      "nome": "Índio",
      "nac": "BRA",
      "pos": 2,
@@ -14995,12 +14887,6 @@ window.DADOS_EQUIPAS = {
      "num": 43
     },
     {
-     "nome": "William Klaus",
-     "nac": "BRA",
-     "pos": 1,
-     "num": 44
-    },
-    {
      "nome": "Maxwell",
      "nac": "BRA",
      "pos": 3,
@@ -15050,7 +14936,7 @@ window.DADOS_EQUIPAS = {
      "num": 1
     },
     {
-     "nome": "Lucas Justen",
+     "nome": "Júlio",
      "nac": "BRA",
      "pos": 1,
      "num": 2
@@ -15062,13 +14948,25 @@ window.DADOS_EQUIPAS = {
      "num": 3
     },
     {
+     "nome": "Diego Leão",
+     "nac": "BRA",
+     "pos": 1,
+     "num": 4
+    },
+    {
      "nome": "Rodrigo Souza",
      "nac": "BRA",
      "pos": 2,
      "num": 5
     },
     {
-     "nome": "Diego Tavares",
+     "nome": "Jota",
+     "nac": "BRA",
+     "pos": 1,
+     "num": 6
+    },
+    {
+     "nome": "Emanuell Ferreira",
      "nac": "BRA",
      "pos": 3,
      "num": 7
@@ -15080,7 +14978,7 @@ window.DADOS_EQUIPAS = {
      "num": 8
     },
     {
-     "nome": "William Pottker",
+     "nome": "Brandão",
      "nac": "BRA",
      "pos": 3,
      "num": 9
@@ -15090,18 +14988,6 @@ window.DADOS_EQUIPAS = {
      "nac": "BRA",
      "pos": 2,
      "num": 10
-    },
-    {
-     "nome": "Luis Phelipe",
-     "nac": "BRA",
-     "pos": 3,
-     "num": 11
-    },
-    {
-     "nome": "Diogo Silva",
-     "nac": "BRA",
-     "pos": 0,
-     "num": 12
     },
     {
      "nome": "Diego Porfírio",
@@ -15116,13 +15002,13 @@ window.DADOS_EQUIPAS = {
      "num": 14
     },
     {
-     "nome": "Weverton",
+     "nome": "Gabriel Caran",
      "nac": "BRA",
      "pos": 1,
      "num": 15
     },
     {
-     "nome": "Léo Gomes",
+     "nome": "Karl",
      "nac": "BRA",
      "pos": 2,
      "num": 16
@@ -15152,15 +15038,15 @@ window.DADOS_EQUIPAS = {
      "num": 20
     },
     {
-     "nome": "Brandão",
+     "nome": "Vitor Ribeiro",
      "nac": "BRA",
      "pos": 3,
      "num": 21
     },
     {
-     "nome": "Thalys",
+     "nome": "Denis",
      "nac": "BRA",
-     "pos": 1,
+     "pos": 2,
      "num": 22
     },
     {
@@ -15168,12 +15054,6 @@ window.DADOS_EQUIPAS = {
      "nac": "COL",
      "pos": 1,
      "num": 23
-    },
-    {
-     "nome": "Daniel Baianinho",
-     "nac": "BRA",
-     "pos": 3,
-     "num": 26
     },
     {
      "nome": "Vinicius Ferrari",
@@ -15188,49 +15068,37 @@ window.DADOS_EQUIPAS = {
      "num": 32
     },
     {
-     "nome": "David Braz",
-     "nac": "BRA",
-     "pos": 1,
-     "num": 33
-    },
-    {
      "nome": "Gustavo Telles",
      "nac": "BRA",
      "pos": 2,
      "num": 35
     },
     {
-     "nome": "Tárik",
-     "nac": "BRA",
-     "pos": 2,
-     "num": 38
-    },
-    {
-     "nome": "Márcio Silva",
+     "nome": "Gustavo Almeida",
      "nac": "BRA",
      "pos": 1,
      "num": 44
     },
     {
-     "nome": "Bruno Lopes",
+     "nome": "José Luiz",
      "nac": "BRA",
-     "pos": 3,
-     "num": 77
+     "pos": 0,
+     "num": null
     },
     {
-     "nome": "Diego Leão",
+     "nome": "Di Mauro",
      "nac": "BRA",
      "pos": 1,
      "num": null
     },
     {
-     "nome": "Júlio",
+     "nome": "Guilherme Martins",
      "nac": "BRA",
      "pos": 1,
      "num": null
     },
     {
-     "nome": "Vitor Ribeiro",
+     "nome": "Danilo Peu",
      "nac": "BRA",
      "pos": 3,
      "num": null
@@ -15271,12 +15139,6 @@ window.DADOS_EQUIPAS = {
      "nac": "BRA",
      "pos": 1,
      "num": 3
-    },
-    {
-     "nome": "Pablo",
-     "nac": "BRA",
-     "pos": 1,
-     "num": 4
     },
     {
      "nome": "Matheus Salustiano",
@@ -15327,13 +15189,13 @@ window.DADOS_EQUIPAS = {
      "num": 12
     },
     {
-     "nome": "Luizão",
+     "nome": "Lucas Lima",
      "nac": "BRA",
-     "pos": 1,
-     "num": 15
+     "pos": 2,
+     "num": 14
     },
     {
-     "nome": "João Pedro",
+     "nome": "Jota",
      "nac": "BRA",
      "pos": 1,
      "num": 16
@@ -15343,12 +15205,6 @@ window.DADOS_EQUIPAS = {
      "nac": "BRA",
      "pos": 2,
      "num": 17
-    },
-    {
-     "nome": "Neto Costa",
-     "nac": "BRA",
-     "pos": 3,
-     "num": 19
     },
     {
      "nome": "Felipe Rodrigues",
@@ -15363,16 +15219,10 @@ window.DADOS_EQUIPAS = {
      "num": 21
     },
     {
-     "nome": "Pablo Dyego",
-     "nac": "BRA",
-     "pos": 3,
-     "num": 22
-    },
-    {
-     "nome": "Arthur Bassi",
+     "nome": "Léo Lang",
      "nac": "BRA",
      "pos": 0,
-     "num": 23
+     "num": 22
     },
     {
      "nome": "Wellington Manzoli",
@@ -15399,7 +15249,7 @@ window.DADOS_EQUIPAS = {
      "num": 29
     },
     {
-     "nome": "Júnior Urso",
+     "nome": "Breno Melo",
      "nac": "BRA",
      "pos": 2,
      "num": 30
@@ -15429,28 +15279,28 @@ window.DADOS_EQUIPAS = {
      "num": 35
     },
     {
+     "nome": "Galdino",
+     "nac": "BRA",
+     "pos": 2,
+     "num": 36
+    },
+    {
      "nome": "Daniel Davi",
      "nac": "BRA",
      "pos": 3,
      "num": 37
     },
     {
-     "nome": "Hwaskar",
-     "nac": "BRA",
-     "pos": 3,
-     "num": 39
-    },
-    {
-     "nome": "Matheus Nogueira",
-     "nac": "BRA",
-     "pos": 0,
-     "num": 40
-    },
-    {
      "nome": "Hyoran",
      "nac": "BRA",
      "pos": 2,
      "num": 42
+    },
+    {
+     "nome": "Lucas Reis",
+     "nac": "BRA",
+     "pos": 3,
+     "num": 70
     },
     {
      "nome": "Marcão",
@@ -15475,6 +15325,12 @@ window.DADOS_EQUIPAS = {
      "nac": "BRA",
      "pos": 1,
      "num": 97
+    },
+    {
+     "nome": "Léo Jabá",
+     "nac": "BRA",
+     "pos": 3,
+     "num": 98
     }
    ]
   },
