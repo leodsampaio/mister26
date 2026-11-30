@@ -1,5 +1,5 @@
 {
- "gerado": "2026-11-23T13:52:36.237Z",
+ "gerado": "2026-11-30T14:43:44.388Z",
  "fonte": "en.wikipedia.org (CC BY-SA 4.0)",
  "divisoes": [
   {
@@ -119,7 +119,7 @@
   "academico-de-viseu-f-c": {
    "id": "academico-de-viseu-f-c",
    "artigo": "Académico de Viseu F.C.",
-   "nome": "ACADÉMICO DE VISEU FUTEBOL CLUBE",
+   "nome": "ACADÉMICO DE VISEU",
    "nomeCurto": "Académico de Viseu",
    "pais": "POR",
    "divisao": "PT1",
@@ -324,7 +324,7 @@
   "f-c-alverca": {
    "id": "f-c-alverca",
    "artigo": "F.C. Alverca",
-   "nome": "FUTEBOL CLUBE DE ALVERCA",
+   "nome": "ALVERCA",
    "nomeCurto": "Alverca",
    "pais": "POR",
    "divisao": "PT1",
@@ -541,7 +541,7 @@
   "f-c-arouca": {
    "id": "f-c-arouca",
    "artigo": "F.C. Arouca",
-   "nome": "FUTEBOL CLUBE DE AROUCA",
+   "nome": "AROUCA",
    "nomeCurto": "Arouca",
    "pais": "POR",
    "divisao": "PT1",
@@ -716,7 +716,7 @@
   "s-l-benfica": {
    "id": "s-l-benfica",
    "artigo": "S.L. Benfica",
-   "nome": "SPORT LISBOA E BENFICA",
+   "nome": "BENFICA",
    "nomeCurto": "Benfica",
    "pais": "POR",
    "divisao": "PT1",
@@ -897,7 +897,7 @@
   "s-c-braga": {
    "id": "s-c-braga",
    "artigo": "S.C. Braga",
-   "nome": "SPORTING CLUBE DE BRAGA",
+   "nome": "BRAGA",
    "nomeCurto": "Braga",
    "pais": "POR",
    "divisao": "PT1",
@@ -1271,7 +1271,7 @@
   "g-d-estoril-praia": {
    "id": "g-d-estoril-praia",
    "artigo": "G.D. Estoril Praia",
-   "nome": "GRUPO DESPORTIVO ESTORIL PRAIA",
+   "nome": "ESTORIL PRAIA",
    "nomeCurto": "Estoril Praia",
    "pais": "POR",
    "divisao": "PT1",
@@ -1476,7 +1476,7 @@
   "c-f-estrela-da-amadora": {
    "id": "c-f-estrela-da-amadora",
    "artigo": "C.F. Estrela da Amadora",
-   "nome": "CLUB FOOTBALL ESTRELA DA AMADORA SAD",
+   "nome": "ESTRELA DA AMADORA",
    "nomeCurto": "Estrela da Amadora",
    "pais": "POR",
    "divisao": "PT1",
@@ -1675,7 +1675,7 @@
   "f-c-famalicao": {
    "id": "f-c-famalicao",
    "artigo": "F.C. Famalicão",
-   "nome": "FUTEBOL CLUBE DE FAMALICÃO",
+   "nome": "FAMALICÃO",
    "nomeCurto": "Famalicão",
    "pais": "POR",
    "divisao": "PT1",
@@ -1850,7 +1850,7 @@
   "gil-vicente-f-c": {
    "id": "gil-vicente-f-c",
    "artigo": "Gil Vicente F.C.",
-   "nome": "GIL VICENTE FUTEBOL CLUBE",
+   "nome": "GIL VICENTE",
    "nomeCurto": "Gil Vicente",
    "pais": "POR",
    "divisao": "PT1",
@@ -2049,7 +2049,7 @@
   "c-s-maritimo": {
    "id": "c-s-maritimo",
    "artigo": "C.S. Marítimo",
-   "nome": "CLUB SPORT MARÍTIMO",
+   "nome": "MARÍTIMO",
    "nomeCurto": "Marítimo",
    "pais": "POR",
    "divisao": "PT1",
@@ -2057,7 +2057,7 @@
    "cor1": "#FF0000",
    "cor2": "#FFFFFF",
    "estadio": "Estádio do Marítimo",
-   "capacidade": 10932,
+   "capacidade": 10600,
    "treinador": "Mitchell van der Gaag",
    "posicaoAnterior": null,
    "promovido": true,
@@ -2254,7 +2254,7 @@
   "moreirense-f-c": {
    "id": "moreirense-f-c",
    "artigo": "Moreirense F.C.",
-   "nome": "MOREIRENSE FUTEBOL CLUBE",
+   "nome": "MOREIRENSE",
    "nomeCurto": "Moreirense",
    "pais": "POR",
    "divisao": "PT1",
@@ -2447,7 +2447,7 @@
   "c-d-nacional": {
    "id": "c-d-nacional",
    "artigo": "C.D. Nacional",
-   "nome": "CLUBE DESPORTIVO NACIONAL",
+   "nome": "NACIONAL",
    "nomeCurto": "Nacional",
    "pais": "POR",
    "divisao": "PT1",
@@ -2658,7 +2658,7 @@
   "fc-porto": {
    "id": "fc-porto",
    "artigo": "FC Porto",
-   "nome": "FUTEBOL CLUBE DO PORTO",
+   "nome": "PORTO",
    "nomeCurto": "FC Porto",
    "pais": "POR",
    "divisao": "PT1",
@@ -2851,7 +2851,7 @@
   "rio-ave-f-c": {
    "id": "rio-ave-f-c",
    "artigo": "Rio Ave F.C.",
-   "nome": "RIO AVE FUTEBOL CLUBE",
+   "nome": "RIO AVE",
    "nomeCurto": "Rio Ave",
    "pais": "POR",
    "divisao": "PT1",
@@ -3062,7 +3062,7 @@
   "c-d-santa-clara": {
    "id": "c-d-santa-clara",
    "artigo": "C.D. Santa Clara",
-   "nome": "CLUBE DESPORTIVO SANTA CLARA",
+   "nome": "SANTA CLARA",
    "nomeCurto": "Santa Clara",
    "pais": "POR",
    "divisao": "PT1",
@@ -3231,7 +3231,7 @@
   "sporting-cp": {
    "id": "sporting-cp",
    "artigo": "Sporting CP",
-   "nome": "SPORTING CLUBE DE PORTUGAL",
+   "nome": "SPORTING CP",
    "nomeCurto": "Sporting",
    "pais": "POR",
    "divisao": "PT1",
@@ -3424,7 +3424,7 @@
   "vitoria-s-c": {
    "id": "vitoria-s-c",
    "artigo": "Vitória S.C.",
-   "nome": "VITÓRIA SPORT CLUBE",
+   "nome": "VITÓRIA DE GUIMARÃES",
    "nomeCurto": "Vitória de Guimarães",
    "pais": "POR",
    "divisao": "PT1",
@@ -3623,7 +3623,7 @@
   "club-athletico-paranaense": {
    "id": "club-athletico-paranaense",
    "artigo": "Club Athletico Paranaense",
-   "nome": "CLUB ATHLETICO PARANAENSE",
+   "nome": "ATHLETICO PARANAENSE",
    "nomeCurto": "Athletico Paranaense",
    "pais": "BRA",
    "divisao": "BR1",
@@ -3828,7 +3828,7 @@
   "clube-atletico-mineiro": {
    "id": "clube-atletico-mineiro",
    "artigo": "Clube Atlético Mineiro",
-   "nome": "CLUBE ATLÉTICO MINEIRO",
+   "nome": "ATLÉTICO MINEIRO",
    "nomeCurto": "Atlético Mineiro",
    "pais": "BRA",
    "divisao": "BR1",
@@ -4039,7 +4039,7 @@
   "esporte-clube-bahia": {
    "id": "esporte-clube-bahia",
    "artigo": "Esporte Clube Bahia",
-   "nome": "ESPORTE CLUBE BAHIA",
+   "nome": "BAHIA",
    "nomeCurto": "Bahia",
    "pais": "BRA",
    "divisao": "BR1",
@@ -4232,7 +4232,7 @@
   "botafogo-fr": {
    "id": "botafogo-fr",
    "artigo": "Botafogo FR",
-   "nome": "BOTAFOGO DE FUTEBOL E REGATAS",
+   "nome": "BOTAFOGO",
    "nomeCurto": "Botafogo",
    "pais": "BRA",
    "divisao": "BR1",
@@ -4443,7 +4443,7 @@
   "associacao-chapecoense-de-futebol": {
    "id": "associacao-chapecoense-de-futebol",
    "artigo": "Associação Chapecoense de Futebol",
-   "nome": "ASSOCIAÇÃO CHAPECOENSE DE FUTEBOL",
+   "nome": "CHAPECOENSE",
    "nomeCurto": "Chapecoense",
    "pais": "BRA",
    "divisao": "BR1",
@@ -4666,7 +4666,7 @@
   "sc-corinthians-paulista": {
    "id": "sc-corinthians-paulista",
    "artigo": "SC Corinthians Paulista",
-   "nome": "SPORT CLUB CORINTHIANS PAULISTA",
+   "nome": "CORINTHIANS",
    "nomeCurto": "Corinthians",
    "pais": "BRA",
    "divisao": "BR1",
@@ -4883,7 +4883,7 @@
   "coritiba-foot-ball-club": {
    "id": "coritiba-foot-ball-club",
    "artigo": "Coritiba Foot Ball Club",
-   "nome": "CORITIBA FOOT BALL CLUB",
+   "nome": "CORITIBA",
    "nomeCurto": "Coritiba",
    "pais": "BRA",
    "divisao": "BR1",
@@ -5100,7 +5100,7 @@
   "cruzeiro-ec": {
    "id": "cruzeiro-ec",
    "artigo": "Cruzeiro EC",
-   "nome": "CRUZEIRO ESPORTE CLUBE",
+   "nome": "CRUZEIRO",
    "nomeCurto": "Cruzeiro",
    "pais": "BRA",
    "divisao": "BR1",
@@ -5323,7 +5323,7 @@
   "cr-flamengo": {
    "id": "cr-flamengo",
    "artigo": "CR Flamengo",
-   "nome": "CLUBE DE REGATAS DO FLAMENGO",
+   "nome": "FLAMENGO",
    "nomeCurto": "Flamengo",
    "pais": "BRA",
    "divisao": "BR1",
@@ -5504,7 +5504,7 @@
   "fluminense-fc": {
    "id": "fluminense-fc",
    "artigo": "Fluminense FC",
-   "nome": "FLUMINENSE FOOTBALL CLUB",
+   "nome": "FLUMINENSE",
    "nomeCurto": "Fluminense",
    "pais": "BRA",
    "divisao": "BR1",
@@ -5703,7 +5703,7 @@
   "gremio-fbpa": {
    "id": "gremio-fbpa",
    "artigo": "Grêmio FBPA",
-   "nome": "GRÊMIO FOOT-BALL PORTO ALEGRENSE",
+   "nome": "GRÊMIO",
    "nomeCurto": "Grêmio",
    "pais": "BRA",
    "divisao": "BR1",
@@ -5926,7 +5926,7 @@
   "sc-internacional": {
    "id": "sc-internacional",
    "artigo": "SC Internacional",
-   "nome": "SPORT CLUB INTERNACIONAL",
+   "nome": "INTERNACIONAL",
    "nomeCurto": "Internacional",
    "pais": "BRA",
    "divisao": "BR1",
@@ -6031,6 +6031,12 @@
      "num": 18
     },
     {
+     "nome": "Antonio Sanabria",
+     "nac": "PAR",
+     "pos": 3,
+     "num": 19
+    },
+    {
      "nome": "Kauan Jesus",
      "nac": "BRA",
      "pos": 0,
@@ -6101,7 +6107,7 @@
   "mirassol-futebol-clube": {
    "id": "mirassol-futebol-clube",
    "artigo": "Mirassol Futebol Clube",
-   "nome": "MIRASSOL FUTEBOL CLUBE",
+   "nome": "MIRASSOL",
    "nomeCurto": "Mirassol",
    "pais": "BRA",
    "divisao": "BR1",
@@ -6312,7 +6318,7 @@
   "se-palmeiras": {
    "id": "se-palmeiras",
    "artigo": "SE Palmeiras",
-   "nome": "SOCIEDADE ESPORTIVA PALMEIRAS",
+   "nome": "PALMEIRAS",
    "nomeCurto": "Palmeiras",
    "pais": "BRA",
    "divisao": "BR1",
@@ -6692,7 +6698,7 @@
   "clube-do-remo": {
    "id": "clube-do-remo",
    "artigo": "Clube do Remo",
-   "nome": "CLUBE DO REMO",
+   "nome": "REMO",
    "nomeCurto": "Remo",
    "pais": "BRA",
    "divisao": "BR1",
@@ -6945,7 +6951,7 @@
   "santos-fc": {
    "id": "santos-fc",
    "artigo": "Santos FC",
-   "nome": "SANTOS FUTEBOL CLUBE",
+   "nome": "SANTOS",
    "nomeCurto": "Santos",
    "pais": "BRA",
    "divisao": "BR1",
@@ -7186,7 +7192,7 @@
   "sao-paulo-fc": {
    "id": "sao-paulo-fc",
    "artigo": "São Paulo FC",
-   "nome": "SÃO PAULO FUTEBOL CLUBE",
+   "nome": "SÃO PAULO",
    "nomeCurto": "São Paulo",
    "pais": "BRA",
    "divisao": "BR1",
@@ -7433,7 +7439,7 @@
   "cr-vasco-da-gama": {
    "id": "cr-vasco-da-gama",
    "artigo": "CR Vasco da Gama",
-   "nome": "CLUB DE REGATAS VASCO DA GAMA",
+   "nome": "VASCO DA GAMA",
    "nomeCurto": "Vasco da Gama",
    "pais": "BRA",
    "divisao": "BR1",
@@ -7650,7 +7656,7 @@
   "esporte-clube-vitoria": {
    "id": "esporte-clube-vitoria",
    "artigo": "Esporte Clube Vitória",
-   "nome": "ESPORTE CLUBE VITÓRIA",
+   "nome": "VITÓRIA",
    "nomeCurto": "Vitória",
    "pais": "BRA",
    "divisao": "BR1",
@@ -7891,7 +7897,7 @@
   "academica-de-coimbra": {
    "id": "academica-de-coimbra",
    "artigo": "Académica de Coimbra (football)",
-   "nome": "ASSOCIAÇÃO ACADÉMICA DE COIMBRA – ORGANISMO AUTÓNOMO DE FUTEBOL",
+   "nome": "ACADÉMICA",
    "nomeCurto": "Académica",
    "pais": "POR",
    "divisao": "PT2",
@@ -8066,7 +8072,7 @@
   "avs-futebol-sad": {
    "id": "avs-futebol-sad",
    "artigo": "AVS Futebol SAD",
-   "nome": "AVS FUTEBOL SAD",
+   "nome": "AFS",
    "nomeCurto": "AFS",
    "pais": "POR",
    "divisao": "PT2",
@@ -8241,7 +8247,7 @@
   "amarante-f-c": {
    "id": "amarante-f-c",
    "artigo": "Amarante F.C.",
-   "nome": "AMARANTE FUTEBOL CLUBE",
+   "nome": "AMARANTE",
    "nomeCurto": "Amarante",
    "pais": "POR",
    "divisao": "PT2",
@@ -8422,7 +8428,7 @@
   "s-l-benfica-b": {
    "id": "s-l-benfica-b",
    "artigo": "S.L. Benfica B",
-   "nome": "SPORT LISBOA E BENFICA \"B\"",
+   "nome": "BENFICA B",
    "nomeCurto": "Benfica B",
    "pais": "POR",
    "divisao": "PT2",
@@ -8597,7 +8603,7 @@
   "g-d-chaves": {
    "id": "g-d-chaves",
    "artigo": "G.D. Chaves",
-   "nome": "GRUPO DESPORTIVO DE CHAVES",
+   "nome": "CHAVES",
    "nomeCurto": "Chaves",
    "pais": "POR",
    "divisao": "PT2",
@@ -8814,7 +8820,7 @@
   "s-c-farense": {
    "id": "s-c-farense",
    "artigo": "S.C. Farense",
-   "nome": "SPORTING CLUBE FARENSE",
+   "nome": "FARENSE",
    "nomeCurto": "Farense",
    "pais": "POR",
    "divisao": "PT2",
@@ -8995,7 +9001,7 @@
   "c-d-feirense": {
    "id": "c-d-feirense",
    "artigo": "C.D. Feirense",
-   "nome": "CLUBE DESPORTIVO FEIRENSE",
+   "nome": "FEIRENSE",
    "nomeCurto": "Feirense",
    "pais": "POR",
    "divisao": "PT2",
@@ -9206,7 +9212,7 @@
   "f-c-felgueiras": {
    "id": "f-c-felgueiras",
    "artigo": "F.C. Felgueiras (2006)",
-   "nome": "FUTEBOL CLUBE DE FELGUEIRAS",
+   "nome": "FELGUEIRAS",
    "nomeCurto": "Felgueiras",
    "pais": "POR",
    "divisao": "PT2",
@@ -9423,7 +9429,7 @@
   "leixoes-s-c": {
    "id": "leixoes-s-c",
    "artigo": "Leixões S.C.",
-   "nome": "LEIXÕES SPORT CLUB",
+   "nome": "LEIXÕES",
    "nomeCurto": "Leixões",
    "pais": "POR",
    "divisao": "PT2",
@@ -9622,7 +9628,7 @@
   "lusitania-f-c": {
    "id": "lusitania-f-c",
    "artigo": "Lusitânia F.C.",
-   "nome": "LUSITÂNIA DE LOUROSA FUTEBOL CLUBE",
+   "nome": "LUSITÂNIA LOUROSA",
    "nomeCurto": "Lusitânia Lourosa",
    "pais": "POR",
    "divisao": "PT2",
@@ -9809,7 +9815,7 @@
   "f-c-penafiel": {
    "id": "f-c-penafiel",
    "artigo": "F.C. Penafiel",
-   "nome": "FUTEBOL CLUBE DE PENAFIEL",
+   "nome": "PENAFIEL",
    "nomeCurto": "Penafiel",
    "pais": "POR",
    "divisao": "PT2",
@@ -10008,7 +10014,7 @@
   "portimonense-s-c": {
    "id": "portimonense-s-c",
    "artigo": "Portimonense S.C.",
-   "nome": "PORTIMONENSE SPORTING CLUBE",
+   "nome": "PORTIMONENSE",
    "nomeCurto": "Portimonense",
    "pais": "POR",
    "divisao": "PT2",
@@ -10207,7 +10213,7 @@
   "fc-porto-b": {
    "id": "fc-porto-b",
    "artigo": "FC Porto B",
-   "nome": "FUTEBOL CLUBE DO PORTO B",
+   "nome": "PORTO B",
    "nomeCurto": "Porto B",
    "pais": "POR",
    "divisao": "PT2",
@@ -10394,7 +10400,7 @@
   "sporting-cp-b": {
    "id": "sporting-cp-b",
    "artigo": "Sporting CP B",
-   "nome": "SPORTING CLUBE DE PORTUGAL B",
+   "nome": "SPORTING CP B",
    "nomeCurto": "Sporting CP B",
    "pais": "POR",
    "divisao": "PT2",
@@ -10641,7 +10647,7 @@
   "c-d-tondela": {
    "id": "c-d-tondela",
    "artigo": "C.D. Tondela",
-   "nome": "CLUBE DESPORTIVO DE TONDELA",
+   "nome": "TONDELA",
    "nomeCurto": "Tondela",
    "pais": "POR",
    "divisao": "PT2",
@@ -10834,7 +10840,7 @@
   "s-c-u-torreense": {
    "id": "s-c-u-torreense",
    "artigo": "S.C.U. Torreense",
-   "nome": "SPORT CLUBE UNIÃO TORREENSE",
+   "nome": "TORREENSE",
    "nomeCurto": "Torreense",
    "pais": "POR",
    "divisao": "PT2",
@@ -11045,7 +11051,7 @@
   "u-d-leiria": {
    "id": "u-d-leiria",
    "artigo": "U.D. Leiria",
-   "nome": "UNIÃO DESPORTIVA DE LEIRIA",
+   "nome": "UNIÃO DE LEIRIA",
    "nomeCurto": "União de Leiria",
    "pais": "POR",
    "divisao": "PT2",
@@ -11262,7 +11268,7 @@
   "f-c-vizela": {
    "id": "f-c-vizela",
    "artigo": "F.C. Vizela",
-   "nome": "FUTEBOL CLUBE DE VIZELA",
+   "nome": "VIZELA",
    "nomeCurto": "Vizela",
    "pais": "POR",
    "divisao": "PT2",
@@ -11467,7 +11473,7 @@
   "america-futebol-clube": {
    "id": "america-futebol-clube",
    "artigo": "América Futebol Clube (MG)",
-   "nome": "AMÉRICA FUTEBOL CLUBE",
+   "nome": "AMÉRICA MINEIRO",
    "nomeCurto": "América Mineiro",
    "pais": "BRA",
    "divisao": "BR2",
@@ -11666,7 +11672,7 @@
   "athletic-club": {
    "id": "athletic-club",
    "artigo": "Athletic Club (MG)",
-   "nome": "ATHLETIC CLUB",
+   "nome": "ATHLETIC",
    "nomeCurto": "Athletic",
    "pais": "BRA",
    "divisao": "BR2",
@@ -11895,7 +11901,7 @@
   "atletico-clube-goianiense": {
    "id": "atletico-clube-goianiense",
    "artigo": "Atlético Clube Goianiense",
-   "nome": "ATLÉTICO CLUBE GOIANIENSE",
+   "nome": "ATLÉTICO GOIANIENSE",
    "nomeCurto": "Atlético Goianiense",
    "pais": "BRA",
    "divisao": "BR2",
@@ -12148,7 +12154,7 @@
   "avai-fc": {
    "id": "avai-fc",
    "artigo": "Avaí FC",
-   "nome": "AVAÍ FUTEBOL CLUBE",
+   "nome": "AVAÍ",
    "nomeCurto": "Avaí",
    "pais": "BRA",
    "divisao": "BR2",
@@ -12371,7 +12377,7 @@
   "botafogo-futebol-clube": {
    "id": "botafogo-futebol-clube",
    "artigo": "Botafogo Futebol Clube (SP)",
-   "nome": "BOTAFOGO FUTEBOL CLUBE",
+   "nome": "BOTAFOGO-SP",
    "nomeCurto": "Botafogo-SP",
    "pais": "BRA",
    "divisao": "BR2",
@@ -12546,7 +12552,7 @@
   "ceara-sporting-club": {
    "id": "ceara-sporting-club",
    "artigo": "Ceará Sporting Club",
-   "nome": "CEARÁ SPORTING CLUB",
+   "nome": "CEARÁ",
    "nomeCurto": "Ceará",
    "pais": "BRA",
    "divisao": "BR2",
@@ -12739,7 +12745,7 @@
   "clube-de-regatas-brasil": {
    "id": "clube-de-regatas-brasil",
    "artigo": "Clube de Regatas Brasil",
-   "nome": "CLUBE DE REGATAS BRASIL",
+   "nome": "CRB",
    "nomeCurto": "CRB",
    "pais": "BRA",
    "divisao": "BR2",
@@ -12962,7 +12968,7 @@
   "criciuma-esporte-clube": {
    "id": "criciuma-esporte-clube",
    "artigo": "Criciúma Esporte Clube",
-   "nome": "CRICIÚMA ESPORTE CLUBE",
+   "nome": "CRICIÚMA",
    "nomeCurto": "Criciúma",
    "pais": "BRA",
    "divisao": "BR2",
@@ -13167,7 +13173,7 @@
   "cuiaba-esporte-clube": {
    "id": "cuiaba-esporte-clube",
    "artigo": "Cuiabá Esporte Clube",
-   "nome": "CUIABÁ ESPORTE CLUBE",
+   "nome": "CUIABÁ",
    "nomeCurto": "Cuiabá",
    "pais": "BRA",
    "divisao": "BR2",
@@ -13360,7 +13366,7 @@
   "fortaleza-esporte-clube": {
    "id": "fortaleza-esporte-clube",
    "artigo": "Fortaleza Esporte Clube",
-   "nome": "FORTALEZA ESPORTE CLUBE",
+   "nome": "FORTALEZA",
    "nomeCurto": "Fortaleza",
    "pais": "BRA",
    "divisao": "BR2",
@@ -13589,7 +13595,7 @@
   "goias-esporte-clube": {
    "id": "goias-esporte-clube",
    "artigo": "Goiás Esporte Clube",
-   "nome": "GOIÁS ESPORTE CLUBE",
+   "nome": "GOIÁS",
    "nomeCurto": "Goiás",
    "pais": "BRA",
    "divisao": "BR2",
@@ -13788,7 +13794,7 @@
   "esporte-clube-juventude": {
    "id": "esporte-clube-juventude",
    "artigo": "Esporte Clube Juventude",
-   "nome": "ESPORTE CLUBE JUVENTUDE",
+   "nome": "JUVENTUDE",
    "nomeCurto": "Juventude",
    "pais": "BRA",
    "divisao": "BR2",
@@ -14023,7 +14029,7 @@
   "londrina-esporte-clube": {
    "id": "londrina-esporte-clube",
    "artigo": "Londrina Esporte Clube",
-   "nome": "LONDRINA ESPORTE CLUBE",
+   "nome": "LONDRINA",
    "nomeCurto": "Londrina",
    "pais": "BRA",
    "divisao": "BR2",
@@ -14270,7 +14276,7 @@
   "clube-nautico-capibaribe": {
    "id": "clube-nautico-capibaribe",
    "artigo": "Clube Náutico Capibaribe",
-   "nome": "CLUBE NÁUTICO CAPIBARIBE",
+   "nome": "NÁUTICO",
    "nomeCurto": "Náutico",
    "pais": "BRA",
    "divisao": "BR2",
@@ -14475,7 +14481,7 @@
   "gremio-novorizontino": {
    "id": "gremio-novorizontino",
    "artigo": "Grêmio Novorizontino",
-   "nome": "GRÊMIO NOVORIZONTINO",
+   "nome": "NOVORIZONTINO",
    "nomeCurto": "Novorizontino",
    "pais": "BRA",
    "divisao": "BR2",
@@ -14710,7 +14716,7 @@
   "operario-ferroviario-esporte-clube": {
    "id": "operario-ferroviario-esporte-clube",
    "artigo": "Operário Ferroviário Esporte Clube",
-   "nome": "OPERÁRIO FERROVIÁRIO ESPORTE CLUBE",
+   "nome": "OPERÁRIO FERROVIÁRIO",
    "nomeCurto": "Operário Ferroviário",
    "pais": "BRA",
    "divisao": "BR2",
@@ -14915,7 +14921,7 @@
   "associacao-atletica-ponte-preta": {
    "id": "associacao-atletica-ponte-preta",
    "artigo": "Associação Atlética Ponte Preta",
-   "nome": "ASSOCIAÇÃO ATLÉTICA PONTE PRETA",
+   "nome": "PONTE PRETA",
    "nomeCurto": "Ponte Preta",
    "pais": "BRA",
    "divisao": "BR2",
@@ -15108,7 +15114,7 @@
   "sao-bernardo-futebol-clube": {
    "id": "sao-bernardo-futebol-clube",
    "artigo": "São Bernardo Futebol Clube",
-   "nome": "SÃO BERNARDO FUTEBOL CLUBE LTDA.",
+   "nome": "SÃO BERNARDO",
    "nomeCurto": "São Bernardo",
    "pais": "BRA",
    "divisao": "BR2",
@@ -15337,7 +15343,7 @@
   "sport-club-do-recife": {
    "id": "sport-club-do-recife",
    "artigo": "Sport Club do Recife",
-   "nome": "SPORT CLUB DO RECIFE",
+   "nome": "SPORT",
    "nomeCurto": "Sport",
    "pais": "BRA",
    "divisao": "BR2",
@@ -15345,7 +15351,7 @@
    "cor1": "#000000",
    "cor2": "#000000",
    "estadio": "Ilha do Retiro",
-   "capacidade": 32983,
+   "capacidade": 27325,
    "treinador": "Mariano Soso",
    "posicaoAnterior": null,
    "promovido": false,
@@ -15388,12 +15394,6 @@
      "num": 9
     },
     {
-     "nome": "Carlos de Pena",
-     "nac": "URU",
-     "pos": 2,
-     "num": 10
-    },
-    {
      "nome": "Denis",
      "nac": "BRA",
      "pos": 0,
@@ -15422,18 +15422,6 @@
      "nac": "BRA",
      "pos": 0,
      "num": 21
-    },
-    {
-     "nome": "Zé Gabriel",
-     "nac": "BRA",
-     "pos": 2,
-     "num": 23
-    },
-    {
-     "nome": "Clayson",
-     "nac": "BRA",
-     "pos": 3,
-     "num": 25
     },
     {
      "nome": "Thiago Couto",
@@ -15526,12 +15514,6 @@
      "num": 76
     },
     {
-     "nome": "Dudu Teodora",
-     "nac": "BRA",
-     "pos": 3,
-     "num": 77
-    },
-    {
      "nome": "Kervin Andrade",
      "nac": "VEN",
      "pos": 2,
@@ -15554,7 +15536,7 @@
   "vila-nova-futebol-clube": {
    "id": "vila-nova-futebol-clube",
    "artigo": "Vila Nova Futebol Clube",
-   "nome": "VILA NOVA FUTEBOL CLUBE",
+   "nome": "VILA NOVA",
    "nomeCurto": "Vila Nova",
    "pais": "BRA",
    "divisao": "BR2",
