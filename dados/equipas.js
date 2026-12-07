@@ -1,5 +1,5 @@
 window.DADOS_EQUIPAS = {
- "gerado": "2026-11-30T14:43:44.388Z",
+ "gerado": "2026-12-07T14:28:03.092Z",
  "fonte": "en.wikipedia.org (CC BY-SA 4.0)",
  "divisoes": [
   {
@@ -4241,7 +4241,7 @@ window.DADOS_EQUIPAS = {
    "cor2": "#000000",
    "estadio": "Estádio Olímpico Nilton Santos",
    "capacidade": 46831,
-   "treinador": "Tite",
+   "treinador": "Vacant",
    "posicaoAnterior": 6,
    "promovido": false,
    "despromovido": false,
@@ -4464,12 +4464,6 @@ window.DADOS_EQUIPAS = {
      "num": 3
     },
     {
-     "nome": "João Paulo",
-     "nac": "BRA",
-     "pos": 1,
-     "num": 4
-    },
-    {
      "nome": "Heitor",
      "nac": "BRA",
      "pos": 1,
@@ -4480,12 +4474,6 @@ window.DADOS_EQUIPAS = {
      "nac": "BRA",
      "pos": 1,
      "num": 6
-    },
-    {
-     "nome": "Marcinho",
-     "nac": "BRA",
-     "pos": 3,
-     "num": 7
     },
     {
      "nome": "Robert Santos",
@@ -4612,12 +4600,6 @@ window.DADOS_EQUIPAS = {
      "nac": "BRA",
      "pos": 2,
      "num": 55
-    },
-    {
-     "nome": "Rubens Ricoldi",
-     "nac": "BRA",
-     "pos": 3,
-     "num": 70
     },
     {
      "nome": "Dylan Borrero",
@@ -5317,6 +5299,18 @@ window.DADOS_EQUIPAS = {
      "nac": "ECU",
      "pos": 3,
      "num": 99
+    },
+    {
+     "nome": "Rodriguinho",
+     "nac": "BRA",
+     "pos": 3,
+     "num": null
+    },
+    {
+     "nome": "Chico da Costa",
+     "nac": "BRA",
+     "pos": 3,
+     "num": null
     }
    ]
   },
@@ -5790,22 +5784,10 @@ window.DADOS_EQUIPAS = {
      "num": 12
     },
     {
-     "nome": "Marcos Rocha",
-     "nac": "BRA",
-     "pos": 1,
-     "num": 14
-    },
-    {
      "nome": "Danilo Barbosa",
      "nac": "BRA",
      "pos": 2,
      "num": 15
-    },
-    {
-     "nome": "Dodi",
-     "nac": "BRA",
-     "pos": 2,
-     "num": 17
     },
     {
      "nome": "João Pedro",
@@ -5856,12 +5838,6 @@ window.DADOS_EQUIPAS = {
      "num": 31
     },
     {
-     "nome": "Caio Paulista",
-     "nac": "BRA",
-     "pos": 1,
-     "num": 38
-    },
-    {
      "nome": "Tiago",
      "nac": "BRA",
      "pos": 2,
@@ -5908,12 +5884,6 @@ window.DADOS_EQUIPAS = {
      "nac": "BRA",
      "pos": 1,
      "num": 82
-    },
-    {
-     "nome": "Carlos Vinícius",
-     "nac": "BRA",
-     "pos": 3,
-     "num": 95
     },
     {
      "nome": "José Enamorado",
@@ -6116,7 +6086,7 @@ window.DADOS_EQUIPAS = {
    "cor2": "#FFF200",
    "estadio": "José Maria de Campos Maia",
    "capacidade": 14534,
-   "treinador": "Rafael Guanaes",
+   "treinador": "Vacant",
    "posicaoAnterior": 4,
    "promovido": false,
    "despromovido": false,
@@ -6532,12 +6502,6 @@ window.DADOS_EQUIPAS = {
      "num": 5
     },
     {
-     "nome": "Gabriel",
-     "nac": "BRA",
-     "pos": 2,
-     "num": 6
-    },
-    {
      "nome": "Eric Ramires",
      "nac": "BRA",
      "pos": 2,
@@ -6749,24 +6713,6 @@ window.DADOS_EQUIPAS = {
      "num": 7
     },
     {
-     "nome": "Patrick",
-     "nac": "BRA",
-     "pos": 2,
-     "num": 8
-    },
-    {
-     "nome": "Gabriel Poveda",
-     "nac": "BRA",
-     "pos": 3,
-     "num": 9
-    },
-    {
-     "nome": "Jáderson",
-     "nac": "BRA",
-     "pos": 2,
-     "num": 10
-    },
-    {
      "nome": "Marllon",
      "nac": "BRA",
      "pos": 1,
@@ -6833,10 +6779,10 @@ window.DADOS_EQUIPAS = {
      "num": 30
     },
     {
-     "nome": "Edson Fernando",
+     "nome": "Matheus Alexandre",
      "nac": "BRA",
-     "pos": 2,
-     "num": 35
+     "pos": 1,
+     "num": 32
     },
     {
      "nome": "Eduardo Melo",
@@ -6887,12 +6833,6 @@ window.DADOS_EQUIPAS = {
      "num": 97
     },
     {
-     "nome": "Matheus Alexandre",
-     "nac": "BRA",
-     "pos": 1,
-     "num": null
-    },
-    {
      "nome": "Andrés González",
      "nac": "COL",
      "pos": 3,
@@ -6917,12 +6857,6 @@ window.DADOS_EQUIPAS = {
      "num": 65
     },
     {
-     "nome": "Iván Alvariño",
-     "nac": "ARG",
-     "pos": 1,
-     "num": null
-    },
-    {
      "nome": "Kadu",
      "nac": "BRA",
      "pos": 1,
@@ -6930,12 +6864,6 @@ window.DADOS_EQUIPAS = {
     },
     {
      "nome": "Dodô",
-     "nac": "BRA",
-     "pos": 2,
-     "num": null
-    },
-    {
-     "nome": "Guty",
      "nac": "BRA",
      "pos": 2,
      "num": null
@@ -7355,6 +7283,12 @@ window.DADOS_EQUIPAS = {
      "nac": "BRA",
      "pos": 3,
      "num": 37
+    },
+    {
+     "nome": "Igor Felisberto",
+     "nac": "BRA",
+     "pos": 1,
+     "num": 40
     },
     {
      "nome": "João Pedro",
@@ -7891,6 +7825,12 @@ window.DADOS_EQUIPAS = {
      "nac": "BRA",
      "pos": 1,
      "num": 98
+    },
+    {
+     "nome": "Pablo Baianinho",
+     "nac": "BRA",
+     "pos": 2,
+     "num": null
     }
    ]
   },
@@ -9422,7 +9362,7 @@ window.DADOS_EQUIPAS = {
      "nome": "Nuno Namora",
      "nac": "POR",
      "pos": 1,
-     "num": null
+     "num": 95
     }
    ]
   },
@@ -11256,12 +11196,6 @@ window.DADOS_EQUIPAS = {
      "nac": "AUT",
      "pos": 0,
      "num": 99
-    },
-    {
-     "nome": "Famana Quizera",
-     "nac": "GNB",
-     "pos": 2,
-     "num": null
     }
    ]
   },
@@ -11461,12 +11395,6 @@ window.DADOS_EQUIPAS = {
      "nac": "AUS",
      "pos": 3,
      "num": 99
-    },
-    {
-     "nome": "Abdul Awudu",
-     "nac": "GHA",
-     "pos": 3,
-     "num": null
     }
    ]
   },
@@ -12361,12 +12289,6 @@ window.DADOS_EQUIPAS = {
      "num": 90
     },
     {
-     "nome": "Bruno Ferreira",
-     "nac": "BRA",
-     "pos": 0,
-     "num": 94
-    },
-    {
      "nome": "Wenderson",
      "nac": "BRA",
      "pos": 2,
@@ -12546,6 +12468,12 @@ window.DADOS_EQUIPAS = {
      "nac": "BRA",
      "pos": 1,
      "num": 34
+    },
+    {
+     "nome": "Iván Alvariño",
+     "nac": "ARG",
+     "pos": 1,
+     "num": null
     }
    ]
   },
@@ -12561,7 +12489,7 @@ window.DADOS_EQUIPAS = {
    "cor2": "#000000",
    "estadio": "Castelão",
    "capacidade": 63908,
-   "treinador": "Daniel Paulista",
+   "treinador": "Alex",
    "posicaoAnterior": null,
    "promovido": false,
    "despromovido": true,
@@ -13519,12 +13447,6 @@ window.DADOS_EQUIPAS = {
      "num": 29
     },
     {
-     "nome": "Welliton",
-     "nac": "BRA",
-     "pos": 3,
-     "num": 31
-    },
-    {
      "nome": "Luiz Fernando",
      "nac": "BRA",
      "pos": 3,
@@ -13567,28 +13489,28 @@ window.DADOS_EQUIPAS = {
      "num": 41
     },
     {
-     "nome": "Rodriguinho",
-     "nac": "BRA",
-     "pos": 3,
-     "num": 75
-    },
-    {
-     "nome": "Paulo Baya",
-     "nac": "BRA",
-     "pos": 3,
-     "num": 77
-    },
-    {
      "nome": "Lucas Sasha",
      "nac": "BRA",
      "pos": 2,
      "num": 88
     },
     {
-     "nome": "Chico da Costa",
+     "nome": "Kauan Rodrigues",
+     "nac": "BRA",
+     "pos": 2,
+     "num": null
+    },
+    {
+     "nome": "Pablo Roberto",
+     "nac": "BRA",
+     "pos": 2,
+     "num": null
+    },
+    {
+     "nome": "Allanzinho",
      "nac": "BRA",
      "pos": 3,
-     "num": 91
+     "num": null
     }
    ]
   },
@@ -14640,12 +14562,6 @@ window.DADOS_EQUIPAS = {
      "num": 29
     },
     {
-     "nome": "Nicolas Careca",
-     "nac": "BRA",
-     "pos": 3,
-     "num": 30
-    },
-    {
      "nome": "César Augusto",
      "nac": "BRA",
      "pos": 0,
@@ -14996,40 +14912,16 @@ window.DADOS_EQUIPAS = {
      "num": 10
     },
     {
-     "nome": "Diego Porfírio",
-     "nac": "BRA",
-     "pos": 1,
-     "num": 13
-    },
-    {
      "nome": "Danilo Barcelos",
      "nac": "BRA",
      "pos": 1,
      "num": 14
     },
     {
-     "nome": "Gabriel Caran",
-     "nac": "BRA",
-     "pos": 1,
-     "num": 15
-    },
-    {
-     "nome": "Karl",
-     "nac": "BRA",
-     "pos": 2,
-     "num": 16
-    },
-    {
      "nome": "Miguel Morais",
      "nac": "BRA",
      "pos": 2,
      "num": 17
-    },
-    {
-     "nome": "David da Hora",
-     "nac": "BRA",
-     "pos": 3,
-     "num": 18
     },
     {
      "nome": "Jonathan Cafú",
@@ -15048,12 +14940,6 @@ window.DADOS_EQUIPAS = {
      "nac": "BRA",
      "pos": 3,
      "num": 21
-    },
-    {
-     "nome": "Denis",
-     "nac": "BRA",
-     "pos": 2,
-     "num": 22
     },
     {
      "nome": "Sergio Palacios",
@@ -15089,12 +14975,6 @@ window.DADOS_EQUIPAS = {
      "nome": "José Luiz",
      "nac": "BRA",
      "pos": 0,
-     "num": null
-    },
-    {
-     "nome": "Di Mauro",
-     "nac": "BRA",
-     "pos": 1,
      "num": null
     },
     {
@@ -15181,12 +15061,6 @@ window.DADOS_EQUIPAS = {
      "nac": "BRA",
      "pos": 3,
      "num": 10
-    },
-    {
-     "nome": "Pedro Vitor",
-     "nac": "BRA",
-     "pos": 3,
-     "num": 11
     },
     {
      "nome": "Júnior Oliveira",
@@ -15386,12 +15260,6 @@ window.DADOS_EQUIPAS = {
      "nac": "BRA",
      "pos": 2,
      "num": 8
-    },
-    {
-     "nome": "Pedro Perotti",
-     "nac": "BRA",
-     "pos": 3,
-     "num": 9
     },
     {
      "nome": "Denis",
@@ -15726,12 +15594,6 @@ window.DADOS_EQUIPAS = {
     },
     {
      "nome": "Gustavo Puskas",
-     "nac": "BRA",
-     "pos": 3,
-     "num": null
-    },
-    {
-     "nome": "Rafa Silva",
      "nac": "BRA",
      "pos": 3,
      "num": null
